@@ -28,8 +28,8 @@ if(BUILD_PLAYERBOTS)
   FetchContent_Declare(
     PlayerBots
     SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/modules/PlayerBots"
-    GIT_REPOSITORY "https://github.com/cmangos/playerbots.git"
-    GIT_TAG "master"
+    GIT_REPOSITORY "https://github.com/Tchocorpse/playerbots.git"
+    GIT_TAG "fix-null-quest-item-crash"
   )
 
   FetchContent_GetProperties(PlayerBots)
