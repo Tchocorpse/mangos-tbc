@@ -2194,6 +2194,8 @@ void Spell::SetTargetMap(SpellEffectIndex effIndex, uint32 targetMode, bool targ
                         case 40: // westfall
                         case 85: // tirisfal
                         case 130: // silverpine
+                        case 1497: // undercity
+                        case 1537: // ironforge
                             minimumRequiredSkill = 0;
                             break;
                         case 10: // duskwood
@@ -2203,7 +2205,9 @@ void Spell::SetTargetMap(SpellEffectIndex effIndex, uint32 targetMode, bool targ
                         case 1519: // stormwind
                             minimumRequiredSkill = 55;
                             break;
+                        case 8: // swamp of sorrows
                         case 33: // stranglethorn
+                        case 36: // alterac mountains
                         case 45: // arathi
                             minimumRequiredSkill = 130;
                             break;
@@ -2211,7 +2215,9 @@ void Spell::SetTargetMap(SpellEffectIndex effIndex, uint32 targetMode, bool targ
                         case 47: // hinterlands
                             minimumRequiredSkill = 205;
                             break;
+                        case 25: // blackrock mountain
                         case 41: // deadwind
+                        case 46: // burning steppes
                         case 139: // eastern plaguelands
                             minimumRequiredSkill = 330;
                             break;
@@ -2225,6 +2231,8 @@ void Spell::SetTargetMap(SpellEffectIndex effIndex, uint32 targetMode, bool targ
                         case 141: // teldrassil
                         case 148: // darkshore
                         case 215: // mulgore
+                        case 1637: // orgrimmar
+                        case 1638: // thunder bluff
                         case 1657: // darnassus
                             minimumRequiredSkill = 0;
                             break;
@@ -2233,6 +2241,7 @@ void Spell::SetTargetMap(SpellEffectIndex effIndex, uint32 targetMode, bool targ
                             minimumRequiredSkill = 55;
                             break;
                         case 15: // dustwallow
+                        case 400: // thousand needles
                         case 405: // desolace
                             minimumRequiredSkill = 130;
                             break;
@@ -2247,11 +2256,15 @@ void Spell::SetTargetMap(SpellEffectIndex effIndex, uint32 targetMode, bool targ
                                     break;
                             }
                             break;
+                        case 361: // felwood
                         case 440: // tanaris
+                        case 490: // un'goro crater
+                        case 493: // moonglade
                             minimumRequiredSkill = 205;
                             break;
                         case 16: // azshara
                         case 618: // winterspring
+                        case 1377: // silithus
                             minimumRequiredSkill = 330;
                             break;
                     }
